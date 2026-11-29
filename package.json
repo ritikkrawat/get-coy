@@ -1,0 +1,10 @@
+{
+  "name": "coy-discover",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client && npm install",
+    "dev": "concurrently -n api,web \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "test": "npm test --prefix server"
+  },
+  "devDependencies": { "concurrently": "^9.0.0" }
+}
